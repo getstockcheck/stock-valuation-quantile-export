@@ -1,0 +1,6 @@
+.env
+dist/
+kaggle/kaggle_dataset/
+__pycache__/
+*.pyc
+.idea/
