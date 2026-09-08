@@ -1,12 +1,12 @@
 # Stock Valuation Quantile Exporter
 
-由 [{{在此替换成官网链接，例如 StockCheck}}](https://www.getstockcheck.com) 开源的一个小工具：把 A股 / 港股 / 美股的 PE / PB / PS / 股息率 / 回购率 估值分位数，从 Postgres 导出成公开可用的 CSV / Parquet 数据集，并一键发布到 Hugging Face 和 Kaggle。
+由 [StockCheck](https://www.getstockcheck.com) 开源的一个小工具：把 A股 / 港股 / 美股的 PE / PB / PS / 股息率 / 回购率 估值分位数，从 Postgres 导出成公开可用的 CSV / Parquet 数据集，并一键发布到 Hugging Face 和 Kaggle。
 
 A small open-source tool that exports PE / PB / PS / dividend-yield / buyback-rate valuation percentile rankings for China A-share, Hong Kong and US stocks from Postgres into publicly shareable CSV / Parquet files, and publishes them to Hugging Face and Kaggle with one command.
 
 🌐 **完整可视化查询 / Full interactive lookup**: https://www.getstockcheck.com
-📊 **Hugging Face 数据集**: `{{上传后把链接填在这里，例如 https://huggingface.co/datasets/xxx/xxx}}`
-📊 **Kaggle 数据集**: `{{上传后把链接填在这里，例如 https://www.kaggle.com/datasets/xxx/xxx}}`
+📊 **Hugging Face 数据集**: `https://huggingface.co/datasets/stockcheck/stock-valuation-quantile-cn-hk-us`
+📊 **Kaggle 数据集**: `https://www.kaggle.com/datasets/getstockcheck/stock-valuation-quantile-cn-hk-us`
 
 ## 这个仓库有什么 | What's in here
 
