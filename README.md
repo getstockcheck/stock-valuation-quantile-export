@@ -36,6 +36,14 @@ python kaggle/prepare_and_upload.py
 
 Full column dictionary and usage examples live in [`dataset_card_template.md`](./dataset_card_template.md) (or the rendered README on the published dataset page).
 
+## 相关研究指南与工具 | Related Guides & Live Benchmarks
+
+- [Historical valuation percentile methodology (3Y / 5Y / 10Y / 20Y)](https://www.getstockcheck.com/en/guides/historical-valuation-percentile-explained/)
+- [Major market index valuation percentiles (US, HK, China)](https://www.getstockcheck.com/en/index_valuation.html)
+- [Altman Z-Score & Beneish M-Score for China & HK stocks](https://www.getstockcheck.com/en/guides/beneish-m-score-altman-z-score-china-hong-kong/)
+- [Data sources & scoring methodology (CNINFO, HKEXnews, SEC EDGAR)](https://www.getstockcheck.com/en/guides/stockcheck-methodology-data-sources/)
+- [StockCheck vs. Simply Wall St vs. GuruFocus](https://www.getstockcheck.com/en/guides/stockcheck-vs-simply-wall-st-vs-gurufocus/)
+
 ## 免责声明 | Disclaimer
 
 本工具及其产出数据仅供研究与信息参考，不构成投资建议。This tool and its output are for research/informational purposes only and do not constitute investment advice.
